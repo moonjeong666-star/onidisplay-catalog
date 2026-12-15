@@ -18,9 +18,15 @@
             <img src="assets/images/ONI-LOGO1.png" alt="ONI Display Logo">
         </a>
 
-        <a href="https://www.onidisplay.com/contact/" target="_blank" class="contact-btn">
-            Contact
-        </a>
+        <div class="header-actions">
+            <div class="language-switch" role="group" aria-label="Language / 语言">
+                <button class="language-option is-active" type="button" data-language="en" aria-pressed="true">EN</button>
+                <button class="language-option" type="button" data-language="zh" aria-pressed="false">中文</button>
+            </div>
+            <a href="https://www.onidisplay.com/contact/" target="_blank" class="contact-btn" id="contact-label">
+                Contact
+            </a>
+        </div>
     </header>
 
 
@@ -44,7 +50,7 @@
 
         <section class="hero">
             <h1 id="category-title">Catalog</h1>
-            <p class="results-count"><span id="result-count">0</span> Results</p>
+            <p class="results-count"><span id="result-count">0</span> <span id="results-label">Results</span></p>
         </section>
 
 
@@ -74,12 +80,12 @@
             <div class="footer-office">
 
 
-                <h3>
+                <h3 id="factory-title">
                     ONI Factory
                 </h3>
 
 
-                <p>
+                <p id="factory-address">
                     Xiusheng Road, Taihe Town,<br>
                     Baiyun District,<br>
                     Guangzhou, China
@@ -87,7 +93,7 @@
 
 
                 <p>
-                    Email:
+                    <span id="email-label">Email:</span>
                     <a href="mailto:sales1@onishopfitting.com">
                         sales1@onishopfitting.com
                     </a>
@@ -95,7 +101,7 @@
 
 
                 <p>
-                    Phone/WhatsApp:
+                    <span id="phone-label">Phone/WhatsApp:</span>
                     <a href="https://api.whatsapp.com/send?phone=8618620963396&text=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E4%BB%8E%E6%82%A8%E7%9A%84%E7%BD%91%E7%AB%99%E4%B8%8A%E8%8E%B7%E5%8F%96%E4%BA%86%E6%82%A8%E7%9A%84%20WhatsApp%20%E4%BF%A1%E6%81%AF%E3%80%82"
                         target="_blank">
 
@@ -114,32 +120,32 @@
             <div class="footer-column">
 
 
-                <h3>
+                <h3 id="links-title">
                     Links
                 </h3>
 
 
-                <a href="https://www.onidisplay.com/" target="_blank">
+                <a href="https://www.onidisplay.com/" target="_blank" id="home-label">
                     Home
                 </a>
 
 
-                <a href="https://www.onidisplay.com/projects/" target="_blank">
+                <a href="https://www.onidisplay.com/projects/" target="_blank" id="projects-label">
                     Projects
                 </a>
 
 
-                <a href="https://www.onidisplay.com/service/" target="_blank">
+                <a href="https://www.onidisplay.com/service/" target="_blank" id="service-label">
                     Service
                 </a>
 
 
-                <a href="https://www.onidisplay.com/optical-store-fixtures/" target="_blank">
+                <a href="https://www.onidisplay.com/optical-store-fixtures/" target="_blank" id="product-label">
                     Product
                 </a>
 
 
-                <a href="https://www.onidisplay.com/about/" target="_blank">
+                <a href="https://www.onidisplay.com/about/" target="_blank" id="about-label">
                     About
                 </a>
 
@@ -155,7 +161,7 @@
             <div class="footer-column">
 
 
-                <h3>
+                <h3 id="connect-title">
                     Connect
                 </h3>
 
@@ -199,7 +205,7 @@
 
 
 
-        <div class="footer-bottom">
+        <div class="footer-bottom" id="copyright-label">
 
             © 2026 Guangzhou ONI Shopfitting Limited. All Rights Reserved.
 

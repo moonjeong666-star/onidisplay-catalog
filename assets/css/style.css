@@ -30,6 +30,43 @@ body {
     border-bottom: 1px solid var(--line);
 }
 
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.language-switch {
+    display: inline-flex;
+    padding: 4px;
+    border: 1px solid #e5e3df;
+    border-radius: 999px;
+    background: #f5f4f1;
+}
+
+.language-option {
+    min-width: 54px;
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #666;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.language-option:hover {
+    color: var(--text);
+}
+
+.language-option.is-active {
+    background: #ffb700;
+    color: #111;
+    box-shadow: 0 3px 9px rgba(187, 132, 0, .18);
+}
+
 .logo {
     display: block;
     width: 156px;
@@ -202,6 +239,10 @@ body {
     text-transform: uppercase;
 }
 
+html[lang="zh-CN"] .catalog-card h2 {
+    text-transform: none;
+}
+
 .year {
     margin: 4px 0 0;
     font-size: 12px;
@@ -232,7 +273,8 @@ body {
 .cover-link:focus-visible,
 .view-btn:focus-visible,
 .contact-btn:focus-visible,
-.logo:focus-visible {
+.logo:focus-visible,
+.language-option:focus-visible {
     outline: 2px solid var(--gold);
     outline-offset: 3px;
 }
@@ -457,21 +499,31 @@ body {
 @media(max-width:600px) {
     .header {
         height: 92px;
-        padding: 0 20px;
+        padding: 0 12px;
     }
 
     .logo,
     .logo img {
-        width: 116px;
+        width: 96px;
     }
 
     .logo img {
-        height: 116px;
+        height: 96px;
     }
 
     .contact-btn {
-        padding: 12px 28px;
-        font-size: 15px;
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .language-option {
+        min-width: 36px;
+        padding: 8px 7px;
+        font-size: 12px;
     }
 
     .resource-tabs {
@@ -486,7 +538,7 @@ body {
     .resource-tabs [role="tablist"] {
         width: 100%;
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 4px;
     }
 
@@ -494,6 +546,10 @@ body {
         min-width: 0;
         padding: 11px 8px;
         font-size: 14px;
+    }
+
+    html[lang="zh-CN"] .resource-tab {
+        font-size: 13px;
     }
 
     .hero,

@@ -1,0 +1,1 @@
+window.ONI_CATALOG_MANIFEST={"version":1,"source":"文档\\ONI门店设计服务报价单.pdf","title":"广州 ONI 店铺设计价格表","pageCount":1,"pages":[{"src":"page-001.jpg","thumb":"thumb-001.jpg","width":1273,"height":1800}]};
